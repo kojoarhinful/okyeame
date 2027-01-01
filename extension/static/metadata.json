@@ -1,0 +1,15 @@
+{
+  "uuid": "okyeame@kojoarhinful.github.io",
+  "name": "Okyeame",
+  "description": "Your personal meeting agent. Transcribes your conversations, summarises them, emails a recap and answers follow-up questions. By bismarkkojoarhinful.",
+  "url": "https://github.com/kojoarhinful",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "version": 12
+}

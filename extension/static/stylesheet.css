@@ -1,0 +1,76 @@
+.ok-root { width: 360px; height: 540px; padding: 12px; spacing: 8px; font-size: 14px; }
+.ok-root .ok-header { spacing: 8px; padding: 2px 2px; }
+.ok-root .ok-title { font-size: 16px; font-weight: bold; color: #2b2b2f; }
+.ok-root .ok-tabs { background-color: #f1f1f3; border-radius: 12px; padding: 3px; spacing: 2px; }
+.ok-root .ok-tab { border-radius: 9px; padding: 5px 0; color: #77777d; }
+.ok-root .ok-tab-on { background-color: #ffffff; color: #2b2b2f; font-weight: bold; }
+.ok-root .ok-scroll { margin: 0; }
+.ok-root .ok-list { spacing: 4px; padding: 4px 2px; }
+.ok-root .ok-row { border-radius: 14px; padding: 9px 10px; }
+.ok-root .ok-row:hover, .ok-root .ok-row:focus { background-color: #f1f1f3; }
+.ok-root .ok-row-box { spacing: 12px; }
+.ok-root .ok-mark { width: 14px; height: 14px; border-radius: 9px; border: 2px solid #c4c4c9; margin-top: 2px; }
+.ok-root .ok-mark-done { border-color: #2f7cf6; }
+.ok-root .ok-mark-busy { border-color: #f08c3a; }
+.ok-root .ok-mark-live { border-color: #e5484d; background-color: #e5484d; }
+.ok-root .ok-row-title { color: #2b2b2f; }
+.ok-root .ok-muted { color: #8a8a90; font-size: 12px; }
+.ok-root .ok-empty { color: #8a8a90; padding: 24px 12px 10px; text-align: center; }
+.ok-root .ok-turn { padding: 2px 6px; }
+.ok-root .ok-who { color: #8a8a90; font-size: 12px; font-weight: bold; padding-top: 6px; }
+.ok-root .ok-who-you { color: #2f7cf6; }
+.ok-root .ok-text { color: #2b2b2f; }
+.ok-root .ok-heading { font-weight: bold; color: #2b2b2f; padding: 10px 6px 2px; }
+.ok-root .ok-question { background-color: #2f7cf6; color: #ffffff; border-radius: 16px; padding: 8px 12px; margin: 8px 0 2px 48px; }
+.ok-root .ok-answer { background-color: #f1f1f3; color: #2b2b2f; border-radius: 16px; padding: 9px 12px; margin-right: 24px; }
+.ok-root .ok-link { color: #8a8a90; font-size: 12px; padding: 1px 12px; }
+.ok-root .ok-link:hover { color: #2f7cf6; }
+.ok-root .ok-chip { background-color: #f1f1f3; color: #2b2b2f; border-radius: 14px; padding: 7px 14px; margin: 3px 0; }
+.ok-root .ok-chip:hover, .ok-root .ok-chip:focus { background-color: #e6e6ea; }
+.ok-root .ok-entry { background-color: #f1f1f3; color: #2b2b2f; border: 2px solid transparent; border-radius: 14px; padding: 8px 12px; box-shadow: none; caret-color: #2b2b2f; }
+.ok-root .ok-entry:focus { border-color: #2f7cf6; box-shadow: none; }
+.ok-root .ok-footer { spacing: 6px; }
+.ok-root .ok-pill { border-radius: 12px; padding: 6px 13px; color: #55555b; font-weight: bold; }
+.ok-root .ok-pill:hover, .ok-root .ok-pill:focus { background-color: #e9e9ec; }
+.ok-root .ok-soft { background-color: #f1f1f3; }
+.ok-root .ok-blue, .ok-root .ok-blue:hover, .ok-root .ok-blue:focus { background-color: #2f7cf6; color: #ffffff; }
+.ok-root .ok-red, .ok-root .ok-red:hover, .ok-root .ok-red:focus { background-color: #e5484d; color: #ffffff; }
+.ok-root .ok-red-text { color: #e5484d; }
+.ok-root .ok-icon { border-radius: 12px; padding: 7px; color: #6b6b71; }
+.ok-root .ok-icon:hover, .ok-root .ok-icon:focus { background-color: #f1f1f3; }
+.ok-root .ok-error { color: #b42318; font-size: 12px; padding: 0 6px; }
+.okyeame-bars { background-color: rgba(24, 24, 27, 0.9); border-radius: 10px; padding: 6px 8px; spacing: 3px; }
+.okyeame-bar { width: 3px; height: 14px; border-radius: 2px; background-color: #ff5a5f; }
+.ok-root .ok-entry StLabel.hint-text { color: #8a8a90; }
+.ok-root .ok-chart { padding: 6px 8px 8px; border-bottom: 1px solid #ececef; }
+.ok-root .ok-graph { height: 48px; }
+.ok-root .ok-graph > StBoxLayout { width: 24px; }
+.ok-root .ok-graph-bar { width: 14px; border-radius: 3px; background-color: #5fc466; }
+.ok-root .ok-graph-today { background-color: #2f7cf6; }
+.ok-root .ok-day { font-weight: bold; color: #4a4a50; padding-top: 8px; }
+.ok-root .ok-pill-box { spacing: 6px; }
+.ok-root .ok-splash-box { spacing: 12px; padding: 36px 24px; }
+.ok-root .ok-badge { width: 44px; height: 44px; border-radius: 22px; background-color: #eaf2fe; color: #2f7cf6; }
+.ok-root .ok-splash-title { font-size: 18px; font-weight: bold; color: #2b2b2f; text-align: center; }
+.ok-root .ok-splash-text { color: #6b6b71; text-align: center; }
+.ok-root .ok-big { padding: 10px 22px; margin-top: 8px; }
+.ok-root.ok-dark .ok-title, .ok-root.ok-dark .ok-row-title, .ok-root.ok-dark .ok-text, .ok-root.ok-dark .ok-heading, .ok-root.ok-dark .ok-day, .ok-root.ok-dark .ok-splash-title, .ok-root.ok-dark .ok-chip { color: #ececf0; }
+.ok-root.ok-dark .ok-muted, .ok-root.ok-dark .ok-empty, .ok-root.ok-dark .ok-splash-text, .ok-root.ok-dark .ok-tab, .ok-root.ok-dark .ok-pill, .ok-root.ok-dark .ok-icon, .ok-root.ok-dark .ok-link { color: #b4b4bc; }
+.ok-root.ok-dark .ok-tabs, .ok-root.ok-dark .ok-answer, .ok-root.ok-dark .ok-chip, .ok-root.ok-dark .ok-soft, .ok-root.ok-dark .ok-row:hover, .ok-root.ok-dark .ok-row:focus, .ok-root.ok-dark .ok-icon:hover, .ok-root.ok-dark .ok-icon:focus, .ok-root.ok-dark .ok-pill:hover, .ok-root.ok-dark .ok-pill:focus { background-color: #35353b; }
+.ok-root.ok-dark .ok-answer { color: #ececf0; }
+.ok-root.ok-dark .ok-tab-on { background-color: #4a4a52; color: #ffffff; }
+.ok-root.ok-dark .ok-chart { border-bottom: 1px solid #3a3a40; }
+.ok-root.ok-dark .ok-badge { background-color: #26354d; }
+.ok-root.ok-dark .ok-blue, .ok-root.ok-dark .ok-blue:hover, .ok-root.ok-dark .ok-blue:focus { background-color: #2f7cf6; color: #ffffff; }
+.ok-root.ok-dark .ok-red, .ok-root.ok-dark .ok-red:hover, .ok-root.ok-dark .ok-red:focus { background-color: #e5484d; color: #ffffff; }
+.ok-root.ok-dark .ok-red-text { color: #ff6b70; }
+.ok-root .ok-form { spacing: 6px; }
+.ok-root .ok-copied, .ok-root.ok-dark .ok-copied { color: #2fa84f; font-weight: bold; }
+.ok-root .ok-wave-box { spacing: 12px; padding: 24px 12px; }
+.ok-root .ok-wave { spacing: 4px; }
+.ok-root .ok-line { border-radius: 14px; }
+.ok-root .ok-line-on { background-color: #f1f1f3; }
+.ok-root.ok-dark .ok-line-on { background-color: #35353b; }
+.ok-root .ok-line .ok-row:hover, .ok-root .ok-line .ok-row:focus, .ok-root.ok-dark .ok-line .ok-row:hover, .ok-root.ok-dark .ok-line .ok-row:focus { background-color: transparent; }
+.ok-root .ok-line .ok-bin { margin-right: 6px; }
+.ok-root .ok-line .ok-bin:hover, .ok-root .ok-line .ok-bin:focus, .ok-root.ok-dark .ok-line .ok-bin:hover, .ok-root.ok-dark .ok-line .ok-bin:focus { background-color: transparent; color: #e5484d; }

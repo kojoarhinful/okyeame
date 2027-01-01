@@ -1,0 +1,23 @@
+{
+  "name": "okyeame",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc -p extension/tsconfig.json --noEmit && tsc -p internal/desktop/ui/tsconfig.json --noEmit",
+    "build:extension": "tsc -p extension/tsconfig.json && cp -R extension/static/. extension/dist/",
+    "build:ui": "tsc -p internal/desktop/ui/tsconfig.json",
+    "build": "npm run build:extension && npm run build:ui",
+    "format:check": "prettier --check \"extension/src/**/*.ts\" \"internal/desktop/ui/**/*.ts\""
+  },
+  "devDependencies": {
+    "@girs/gnome-shell": "49.1.0",
+    "@girs/soup-3.0": "^3.6.5-4.0.0-beta.38",
+    "prettier": "3.6.2",
+    "typescript": "5.9"
+  },
+  "overrides": {
+    "@girs/gjs": "4.0.0-beta.38",
+    "@girs/gio-2.0": "2.86.0-4.0.0-beta.38",
+    "@girs/glib-2.0": "2.86.0-4.0.0-beta.38",
+    "@girs/gobject-2.0": "2.86.0-4.0.0-beta.38"
+  }
+}
